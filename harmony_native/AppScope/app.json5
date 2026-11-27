@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.hc.pcbridgeprototype",
+    "vendor": "何浩搏",
+    "versionCode": 1000022,
+    "versionName": "0.2.21",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name"
+  }
+}
